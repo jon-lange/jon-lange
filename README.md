@@ -12,13 +12,13 @@ Senior Director, AI at Ripple Treasury. This is my independent open-source work:
 
 ### LangSpan
 
-**Your agents. On the same page.**
+**The shipping layer for AI coding agents.**
 
 When several coding agents work on a project, their changes still need to fit together. [LangSpan](https://langspan.dev/) brings related work into their sessions, coordinates supported local edits, and checks the combined code before it lands.
 
 It runs locally and works with your existing agents, Git, and CI. People set direction and review the result.
 
-<a href="https://langspan.dev/#edit-coordination">
+<a href="https://langspan.dev/#how-it-works">
   <picture>
     <source media="(prefers-reduced-motion: reduce) and (max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://langspan.dev/assets/product/langspan-card-compact-dark-still.svg">
     <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="https://langspan.dev/assets/product/langspan-card-compact-light-still.svg">
