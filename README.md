@@ -5,7 +5,7 @@
 Senior Director, AI at Ripple Treasury. This is my independent open-source work: tools, engineering methods, and experiments you can inspect and use.
 
 [LinkedIn](https://www.linkedin.com/in/jonathan-lange-ai-architect/) ·
-[X](https://x.com/langej117) ·
+[X](https://x.com/heyjonlange) ·
 [Website](https://jon-lange.github.io/)
 
 ## Current work
