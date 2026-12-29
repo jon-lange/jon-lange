@@ -1,14 +1,26 @@
 # Jon Lange
 
-**I build tools that help people ship reliable software with coding agents.**
-
-Senior Director, AI at Ripple Treasury. This is my independent open-source work: tools, engineering methods, and experiments you can inspect and use.
+**I'm building Clank, the AI desk robot you build yourself.**
 
 [LinkedIn](https://www.linkedin.com/in/jonathan-lange-ai-architect/) ·
 [X](https://x.com/heyjonlange) ·
 [Website](https://jon-lange.github.io/)
 
-## Current work
+## [Clank](https://github.com/jon-lange/clank-bot)
+
+<a href="https://github.com/jon-lange/clank-bot"><img src="https://raw.githubusercontent.com/jon-lange/clank-bot/main/hardware/pictures/clank.gif" alt="Clank wakes up on a desk, comes apart into his 3D-printed parts and electronics, turns around with each part named, and goes back together" width="960"></a>
+
+He talks, he sees, he remembers you, and he puts your Grok Bots to work. He also holds a grudge against every smart
+speaker in your house.
+
+The parts list, 3D prints, wiring and Rust software are all open source. Use Grok, ChatGPT, Claude or an AI on your own
+computer.
+
+**[Build your own](https://github.com/jon-lange/clank-bot#build-your-own)** ·
+[Meet him on your Mac](https://github.com/jon-lange/clank-bot#meet-him-on-your-mac) ·
+[Follow the build on X](https://x.com/heyjonlange)
+
+## Also building
 
 ### LangSpan
 
@@ -17,21 +29,6 @@ Senior Director, AI at Ripple Treasury. This is my independent open-source work:
 When several coding agents work on a project, their changes still need to fit together. [LangSpan](https://langspan.dev/) brings related work into their sessions, coordinates supported local edits, and checks the combined code before it lands.
 
 It runs locally and works with your existing agents, Git, and CI. People set direction and review the result.
-
-<a href="https://langspan.dev/#how-it-works">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce) and (max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://langspan.dev/assets/product/langspan-card-compact-dark-still.svg">
-    <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="https://langspan.dev/assets/product/langspan-card-compact-light-still.svg">
-    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="https://langspan.dev/assets/product/langspan-card-dark-still.svg">
-    <source media="(prefers-reduced-motion: reduce)" srcset="https://langspan.dev/assets/product/langspan-card-light-still.svg">
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://langspan.dev/assets/product/langspan-card-compact-dark.svg">
-    <source media="(max-width: 600px)" srcset="https://langspan.dev/assets/product/langspan-card-compact-light.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="https://langspan.dev/assets/product/langspan-card-dark.svg">
-    <img src="https://langspan.dev/assets/product/langspan-card-light.svg" alt="An illustration: one agent holds a file, an overlapping edit is refused, and the other agent chooses unrelated work." width="960">
-  </picture>
-</a>
-
-<sub>An illustration of supported local coordination.</sub>
 
 [Explore LangSpan](https://langspan.dev/) ·
 [Source](https://github.com/Langspan/LangSpan.dev) ·
@@ -56,10 +53,10 @@ I share the method and the result, including where an experiment changed my mind
 
 ## Previous work
 
-**[Botbench](https://github.com/botbenchhq/botbench)** — an earlier local workbench for coding agents. My development focus is now LangSpan.
+**[Botbench](https://github.com/botbenchhq/botbench)** — an earlier local workbench for coding agents.
 
 ## Writing
 
 [When Building Is Free](https://www.linkedin.com/pulse/when-building-free-jonathan-lange-ouk3c) — what changes when implementation gets faster and feedback becomes the constraint.
 
-<sub>Greater Chicago Area · Personal projects and views.</sub>
+<sub>Senior Director, AI at Ripple Treasury. Greater Chicago Area. Personal projects and views.</sub>
